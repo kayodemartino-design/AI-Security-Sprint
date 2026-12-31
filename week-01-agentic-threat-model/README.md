@@ -99,10 +99,3 @@ flowchart LR
 | Manual decision by the business or risk owner | Turn off the agent at the gateway | Agent business owner |
 
 The kill switch should be tested like a disaster-recovery step: confirm who can trigger it, how long it takes, and how the agent is safely brought back.
-
-## 8. How to present it in an interview
-
-1. Start with the business use and what could go wrong for clients, not the framework names.
-2. Walk through the diagram and point to the trust boundaries where controls sit.
-3. Explain why enforcement lives outside the model, in identity, the policy engine, and the network.
-4. Close with the kill switch and the evidence an auditor or regulator would ask for.
