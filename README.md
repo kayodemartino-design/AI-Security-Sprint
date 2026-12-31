@@ -7,7 +7,7 @@ This repository is Kayode Martins-Olowo's portfolio for a 30-day AI security spr
 | Week | Post | Date |
 | --- | --- | --- |
 | 1 | [Financial-Services Agentic Threat Model & Containment Diagram](week-01-agentic-threat-model/README.md) | Published Dec 30, 2026 |
-| 2 | Minutes-to-Patch Control Standard | Coming Jan 6, 2027 |
+| 2 | Minutes-to-Patch Control Standard | Coming Jan 4, 2027 |
 
 ## About
 
