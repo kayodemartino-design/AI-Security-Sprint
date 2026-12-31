@@ -21,16 +21,16 @@ Each arrow crosses a trust boundary where a control is enforced. Dashed lines ar
 
 ```mermaid
 flowchart LR
-  user["Relationship manager<br/>Entra ID sign-in, MFA"]
-  gw["Agent gateway<br/>AuthN, prompt and output filtering, rate limits"]
-  agent["Ledger Assist runtime<br/>Planner + Azure OpenAI, isolated subnet"]
-  policy["Tool policy engine<br/>Allow-list, argument validation, human approval"]
-  crm["CRM and core-banking API<br/>Read-only, on-behalf-of token"]
-  kb["Knowledge base<br/>SharePoint + vector index, per-user trimming"]
-  mail["Email draft / CRM task<br/>Draft only, no send permission"]
-  mem["Session memory<br/>Per-user, expires, write-validated"]
-  kill["Kill switch<br/>Disable agent identity, tools, or gateway"]
-  siem["SIEM and audit log<br/>Prompts, tool calls, tokens, outputs"]
+  user["Relationship manager: Entra ID sign-in, MFA"]
+  gw["Agent gateway: AuthN, prompt and output filtering, rate limits"]
+  agent["Ledger Assist runtime: Planner + Azure OpenAI, isolated subnet"]
+  policy["Tool policy engine: Allow-list, argument validation, human approval"]
+  crm["CRM and core-banking API: Read-only, on-behalf-of token"]
+  kb["Knowledge base: SharePoint + vector index, per-user trimming"]
+  mail["Email draft / CRM task: Draft only, no send permission"]
+  mem["Session memory: Per-user, expires, write-validated"]
+  kill["Kill switch: Disable agent identity, tools, or gateway"]
+  siem["SIEM and audit log: Prompts, tool calls, tokens, outputs"]
 
   user -->|request| gw
   gw -->|filtered prompt| agent
